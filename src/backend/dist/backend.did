@@ -1,0 +1,33 @@
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type UserId = principal;
+type Timestamp = int;
+type ScanResult = 
+ record {
+   content: text;
+   explanation: text;
+   id: ScanId;
+   indicators: vec text;
+   owner: UserId;
+   riskScore: nat;
+   scanType: text;
+   timestamp: Timestamp;
+   verdict: text;
+ };
+type ScanId = text;
+service : {
+  _initializeAccessControl: () -> ();
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  exportTxt: (id: ScanId) -> (opt text) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getChatbotResponse: (message: text) -> (text) query;
+  getReport: (id: ScanId) -> (opt ScanResult) query;
+  getScanHistory: () -> (vec ScanResult) query;
+  isCallerAdmin: () -> (bool) query;
+  submitContact: (name: text, email: text, message: text) -> (bool);
+  submitScan: (scanType: text, content: text) -> (ScanResult);
+}

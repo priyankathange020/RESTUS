@@ -1,0 +1,24 @@
+{
+  "overview": "Restus is an AI-powered phishing detection SaaS platform that lets users scan URLs, emails, and SMS messages to identify phishing threats. Built with a dark neon UI, smooth animations, and rule-based detection logic, it delivers instant risk reports with verdicts, explanations, and TXT export.",
+  "features": [
+    "Phishing detection for URLs, emails, and SMS with risk scoring",
+    "Animated dashboard with tab-based scanner interface",
+    "Detailed report page with animated risk score bar and verdict",
+    "Floating chatbot assistant with rule-based responses",
+    "Internet Identity authentication with protected routes",
+    "TXT report export",
+    "Contact form with animated confirmation",
+    "Dark neon theme with Framer Motion animations throughout"
+  ],
+  "category": "security",
+  "tags": [
+    "phishing-detection",
+    "cybersecurity",
+    "saas",
+    "ai",
+    "authentication",
+    "dark-theme",
+    "animated-ui"
+  ],
+  "last_updated": "2026-04-11T14:57:06.374Z"
+}
